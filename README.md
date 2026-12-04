@@ -14,7 +14,6 @@ Sou desenvolvedor iniciante, estudante de Sistemas de Informação pela PUC Mina
 # **Welcome!**
 I'm a beginner developer, Information Systems student at PUC Minas. Beyond software development, I am also interested in video editing.
 <br>
-<br>
 ## About
 - Information Systems student
 - Learning more about **C#**
