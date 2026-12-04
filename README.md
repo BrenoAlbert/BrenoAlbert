@@ -1,16 +1,22 @@
+# **Bem-vindo!**
+Sou desenvolvedor iniciante, estudante de Sistemas de Informação pela PUC Minas. Além de desenvolvimento de software, também sou interessado em edição de vídeo.
 
+## Sobre
+- Estudante de Sistemas de Informação
+- Aprendendo mais sobre **C#**
+- Trabalhando em projetos pessoais - [[Legion Launcher](https://github.com/yorudaki/legion-launcher/tree/linux/tui)]
+---
 
-<!--
-**BrenoAlbert/BrenoAlbert** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<details>
+  <summary>🇺🇸 <b>Read in english</b> (Click to expand)</summary>
+  <br>
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# **Welcome!**
+I'm a beginner developer, Information Systems student at PUC Minas. Beyond software development, I am also interested in video editing.
+<br>
+<br>
+## About
+- Information Systems student
+- Learning more about **C#**
+- Working on personal projects - [[Legion Launcher](https://github.com/yorudaki/legion-launcher/tree/linux/tui)]
+</details>
